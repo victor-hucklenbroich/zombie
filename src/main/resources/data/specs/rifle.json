@@ -1,0 +1,8 @@
+{
+  "type": "rifle",
+  "price": 1000,
+  "damage": 70,
+  "capacity": 30,
+  "firerate": 15,
+  "weight": 4.5
+}

@@ -1,0 +1,9 @@
+{
+  "highscore": 0,
+  "coins": 0,
+  "unlocked": {
+    "shotgun": false,
+    "pistol": true,
+    "rifle": false
+  }
+}

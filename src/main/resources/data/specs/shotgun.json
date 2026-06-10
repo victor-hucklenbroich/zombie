@@ -1,0 +1,8 @@
+{
+  "type": "shotgun",
+  "price": 250,
+  "damage": 120,
+  "capacity": 6,
+  "firerate": 40,
+  "weight": 8.5
+}

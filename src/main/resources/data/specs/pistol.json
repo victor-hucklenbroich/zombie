@@ -1,0 +1,8 @@
+{
+  "type": "pistol",
+  "price": 0,
+  "damage": 25,
+  "capacity": 14,
+  "firerate": 25,
+  "weight": 2.5
+}
